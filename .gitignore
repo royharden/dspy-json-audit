@@ -1,0 +1,6 @@
+/.isolated-home/
+/.runtime/
+/.runtime.tar
+/execution.json
+/phase.txt
+/__pycache__/
